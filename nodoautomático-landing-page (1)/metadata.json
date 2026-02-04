@@ -1,0 +1,8 @@
+
+{
+  "name": "NodoAutomático Landing Page",
+  "description": "A high-conversion landing page for an automation agency for SMBs, featuring a Gemini-powered business audit tool.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
